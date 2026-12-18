@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CallVault Recorder</string>
+    <string name="accessibility_service_label">CallVault Recorder Detector</string>
+    <string name="accessibility_service_description">Detects active incoming and outgoing WhatsApp voice and video calls to start and stop local call recording automatically.</string>
+    <string name="notification_listener_label">CallVault Recorder Call Listener</string>
+</resources>
